@@ -7,7 +7,7 @@ int partition(int arr[], int low, int high)
 {
     int pivot = arr[high];
     int i = low - 1;
-    
+    //zzq到此一游
     for(int j = low; j < high; j++)
     {
         if(arr[j] < pivot)
@@ -54,3 +54,4 @@ int main()
 
     return 0;
 }
+
